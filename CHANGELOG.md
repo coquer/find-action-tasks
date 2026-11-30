@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.1](https://github.com/coquer/find-action-tasks/compare/v1.5.0...v1.5.1) (2026-11-30)
+
+
+### Miscellaneous
+
+* switch default branch from solido to master ([445d1e9](https://github.com/coquer/find-action-tasks/commit/445d1e92a855ce869970ee627b28a910d11a8185))
+
 ## [1.5.0](https://github.com/coquer/find-action-tasks/compare/v1.4.0...v1.5.0) (2026-11-30)
 
 
