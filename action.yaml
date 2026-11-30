@@ -2,24 +2,24 @@ name: Find Action Task
 description: 'Small filter action'
 inputs:
   key:
-    description: 'Values that need to be added as a string'
+    description: 'Field used to find the item'
     required: true
   needle:
-    description: 'List of items to filter'
+    description: 'Value the key must equal'
     required: true
   haystack:
-    description: 'List of items to filter from'
+    description: 'Path to a JSON array file'
     required: true
   asString:
-    description: 'Convert the output to a string'
+    description: 'Comma-separated task fields to JSON-encode as strings'
     required: false
     default: ''
   taskKey:
-    description: 'key containing tasks'
+    description: 'Field holding the tasks array'
     required: false
     default: 'tasks'
   attachments:
-    description: 'key containing attachments'
+    description: 'Semicolon-separated location|key|value entries added to every task'
     required: false
     default: ''
 outputs:
